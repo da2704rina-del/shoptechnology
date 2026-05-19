@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Магазин технологий</title>
+</head>
+<body class="light-theme">
+    <header>
+        <div class="container header-content">
+            <div class="logo">Future<span>Tech</span></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#hero">Главная</a></li>
+                    <li><a href="#catalog">Каталог</a></li>
+                    <li><a href="#contact">Заказ</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle" class="btn-theme">Сменить тему</button>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="hero" class="hero">
+            <div class="container">
+                <h1>Технологии завтрашнего дня</h1>
+                <p>Лучшие девайсы для работы, творчества и жизни.</p>
+                <a href="#catalog" class="btn-primary">В магазин</a>
+            </div>
+        </section>
+
+
+        <section id="catalog" class="container section">
+            <h2 class="section-title">Наши новинки</h2>
+            <div id="product-grid" class="grid">
+            </div>
+            <div class="center">
+                <button id="show-more" class="btn-secondary">Показать еще</button>
+            </div>
+        </section>
+
+        <section id="contact" class="container section">
+            <div class="form-card">
+                <h2>Оставить заявку</h2>
+                <p>Напишите нам, и мы поможем с выбором устройства.</p>
+                <form id="feedback-form">
+                    <input type="text" id="user-name" placeholder="Ваше имя" required>
+                    <input type="email" id="user-email" placeholder="Ваш Email" required>
+                    <textarea id="user-message" placeholder="Какой гаджет вас интересует?" required></textarea>
+                    <button type="submit" class="btn-primary">Отправить</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 FutureTech Store. Учебный проект. +85456335486</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
